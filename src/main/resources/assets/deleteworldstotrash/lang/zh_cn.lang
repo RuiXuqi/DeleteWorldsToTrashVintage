@@ -4,8 +4,3 @@ deleteworldstotrash.selectWorld.deleteButton.delete_directly=直接删除
 
 deleteworldstotrash.toast.failed_to_delete_world.title=删除失败：'%s'
 deleteworldstotrash.toast.failed_to_delete_world.content=世界未被删除。
-
-deleteworldstotrash.config.enable_desktop_recycler=启用 Desktop 回收器
-deleteworldstotrash.config.enable_desktop_recycler.tooltip=使用 Java 9+ 桌面功能回收世界。
-deleteworldstotrash.config.enable_file_utils_recycler=启用 File Utils 回收器
-deleteworldstotrash.config.enable_file_utils_recycler.tooltip=使用 JNA File Utils 回收世界。用于 Windows 和 Mac 系统。

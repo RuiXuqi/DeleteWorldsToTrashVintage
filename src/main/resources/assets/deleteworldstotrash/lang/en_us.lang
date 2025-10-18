@@ -4,8 +4,3 @@ deleteworldstotrash.selectWorld.deleteButton.delete_directly=Delete Directly
 
 deleteworldstotrash.toast.failed_to_delete_world.title=Failed to remove '%s'
 deleteworldstotrash.toast.failed_to_delete_world.content=The world is not deleted.
-
-deleteworldstotrash.config.enable_desktop_recycler=Enable Desktop Recycler
-deleteworldstotrash.config.enable_desktop_recycler.tooltip=Use Java 9+ Desktop to recycle worlds.
-deleteworldstotrash.config.enable_file_utils_recycler=Enable File Utils Recycler
-deleteworldstotrash.config.enable_file_utils_recycler.tooltip=Use JNA FileUtils to recycle worlds. Designed to work on Windows and Mac.
