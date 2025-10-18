@@ -1,0 +1,7 @@
+deleteworldstotrash.selectWorld.deleteButton.recycle_bin='%s' будет перемещён в корзину, чтобы вы могли восстановить его позже, при необходимости.
+deleteworldstotrash.selectWorld.deleteButton.trash='%s' будет перемещён в мусор, чтобы вы могли восстановить его позже, при необходимости.
+
+deleteworldstotrash.config.enable_desktop_recycler=Enable Desktop Recycler
+deleteworldstotrash.config.enable_desktop_recycler.tooltip=Use Java 9+ Desktop to recycle worlds.
+deleteworldstotrash.config.enable_file_utils_recycler=Enable File Utils Recycler
+deleteworldstotrash.config.enable_file_utils_recycler.tooltip=Use JNA FileUtils to recycle worlds. Designed to work on Windows and Mac.
