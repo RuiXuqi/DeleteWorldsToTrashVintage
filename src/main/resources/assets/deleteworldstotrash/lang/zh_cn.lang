@@ -1,5 +1,9 @@
 deleteworldstotrash.selectWorld.deleteButton.recycle_bin='%s' 将被移动到回收站，以便您之后需要恢复它。
 deleteworldstotrash.selectWorld.deleteButton.trash='%s' 将被移动到废纸篓，以便您之后需要恢复它。
+deleteworldstotrash.selectWorld.deleteButton.delete_directly=直接删除
+
+deleteworldstotrash.toast.failed_to_delete_world.title=删除失败：'%s'
+deleteworldstotrash.toast.failed_to_delete_world.content=世界未被删除。
 
 deleteworldstotrash.config.enable_desktop_recycler=启用 Desktop 回收器
 deleteworldstotrash.config.enable_desktop_recycler.tooltip=使用 Java 9+ 桌面功能回收世界。

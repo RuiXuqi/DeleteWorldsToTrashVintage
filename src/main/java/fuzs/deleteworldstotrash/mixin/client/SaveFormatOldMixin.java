@@ -22,12 +22,19 @@ public class SaveFormatOldMixin {
             at = @At("HEAD"),
             cancellable = true
     )
-    public void deleteLevel(String saveName, CallbackInfoReturnable<Boolean> callbackInfo) {
-        File file1 = new File(this.savesDirectory, saveName);
-        if (!file1.exists()) {
+    public void deleteWorldToTrash(String saveName, CallbackInfoReturnable<Boolean> callbackInfo) {
+        File file = new File(this.savesDirectory, saveName);
+        if (!file.exists()) {
             callbackInfo.setReturnValue(true);
-        } else if (WorldTrashHandler.isTrashSupported()) {
-            callbackInfo.setReturnValue(WorldTrashHandler.tryMoveToTrash(file1.toPath(), saveName));
+            return;
+        }
+        // Delete directly
+        if (saveName.equals(WorldTrashHandler.failedName)) {
+            WorldTrashHandler.failedName = null;
+            return;
+        }
+        if (WorldTrashHandler.isTrashSupported()) {
+            callbackInfo.setReturnValue(WorldTrashHandler.tryMoveToTrash(file, saveName));
         }
     }
 }
